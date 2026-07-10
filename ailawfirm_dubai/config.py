@@ -10,6 +10,7 @@ from pathlib import Path
 
 DEFAULT_PALACE_PATH = os.path.expanduser("~/.ailawfirm-dubai/palace")
 DEFAULT_COLLECTION_NAME = "ailawfirm_dubai_drawers"
+DEFAULT_COMPRESSED_COLLECTION_NAME = "ailawfirm_dubai_compressed"
 
 DEFAULT_TOPIC_WINGS = [
     "emotions",
@@ -93,6 +94,12 @@ class AILawFirmDubaiConfig:
     @property
     def collection_name(self):
         return self._file_config.get("collection_name", DEFAULT_COLLECTION_NAME)
+
+    @property
+    def compressed_collection_name(self):
+        return self._file_config.get(
+            "compressed_collection_name", DEFAULT_COMPRESSED_COLLECTION_NAME
+        )
 
     @property
     def people_map(self):
