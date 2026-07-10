@@ -596,7 +596,6 @@ def classify_entity(name: str, frequency: int, scores: dict) -> dict:
             signal_categories.add("addressed")
 
     has_two_signal_types = len(signal_categories) >= 2
-    _ = signal_categories - {"pronoun"}  # reserved for future thresholds
 
     if person_ratio >= 0.7 and has_two_signal_types and ps >= 5:
         entity_type = "person"

@@ -1,18 +1,39 @@
 #!/usr/bin/env python3
 """
-AI Brain for Dubai Lawyers · v0.1
+AI Brain for Dubai Lawyers · v2.0
 ================================================
 Dual-system practice OS: DIFC (offshore common-law English) + Dubai Mainland (onshore civil-law Arabic)
 5-language Gulf support: English · العربية · اردو · हिन्दी · Tagalog
 
 Commands:
+    ailawfirm-dubai reception
+        Boot the brain — greet, verify all specialists, turn on retrospective memory,
+        show the last-session recap.
+    ailawfirm-dubai ask "<query>"
+        One-shot: route a single query through the brain (classify → specialist) and
+        print the grounded answer.
+    ailawfirm-dubai chat
+        Interactive terminal session — every line is routed to the right specialist.
+    ailawfirm-dubai recap [-n N]
+        Show the last N interactions from retrospective memory (default 5).
+    ailawfirm-dubai mine <dir> [--mode projects|convos]
+        Mine a directory of files (or chat exports) into the palace.
+    ailawfirm-dubai search "<query>"
+        Semantic search across the palace — verbatim drawer text.
     ailawfirm-dubai init <dir> --system difc|mainland|both
-    ailawfirm-dubai mine <dir>
-    ailawfirm-dubai search "query"
-    ailawfirm-dubai wake-up
+        Initialise a project directory (detect rooms, seed config).
     ailawfirm-dubai status
+        Show what's been filed in the palace.
+    ailawfirm-dubai compress [--wing NAME]
+        Compress drawers using Entity-Aliasing Dialect (~30x reduction).
     ailawfirm-dubai split <dir>
-    ailawfirm-dubai compress
+        Split concatenated transcript mega-files into per-session files.
+    ailawfirm-dubai update
+        Pull the latest firm code, skills, and prompts from upstream.
+    ailawfirm-dubai connect-local
+        One-command setup: install Ollama + download Qwen3 + write config.
+    ailawfirm-dubai wake-up [--wing NAME]
+        Print L0 (identity) + L1 (essential story) — the wake-up context.
 """
 
 import os
@@ -177,7 +198,7 @@ def cmd_compress(args):
     # Connect to palace
     try:
         client = chromadb.PersistentClient(path=palace_path)
-        col = client.get_collection("ailawfirm_dubai_drawers")
+        col = client.get_collection(AILawFirmDubaiConfig().collection_name)
     except Exception:
         print(f"\n  No palace found at {palace_path}")
         print("  Run: ailawfirm-dubai init <dir> then ailawfirm-dubai mine <dir>")
@@ -237,7 +258,9 @@ def cmd_compress(args):
     # Store compressed versions (unless dry-run)
     if not args.dry_run:
         try:
-            comp_col = client.get_or_create_collection("ailawfirm_dubai_compressed")
+            comp_col = client.get_or_create_collection(
+                AILawFirmDubaiConfig().compressed_collection_name
+            )
             for doc_id, compressed, meta, stats in compressed_entries:
                 comp_meta = dict(meta)
                 comp_meta["compression_ratio"] = round(stats["ratio"], 1)
@@ -248,7 +271,7 @@ def cmd_compress(args):
                     metadatas=[comp_meta],
                 )
             print(
-                f"  Stored {len(compressed_entries)} compressed drawers in 'brain_compressed' collection."
+                f"  Stored {len(compressed_entries)} compressed drawers in '{AILawFirmDubaiConfig().compressed_collection_name}' collection."
             )
         except Exception as e:
             print(f"  Error storing compressed drawers: {e}")
@@ -295,14 +318,14 @@ def cmd_recap(args):
 
 WELCOME_BANNER = r"""
 ═══════════════════════════════════════════════════════════════════
-  AI Brain for Dubai Lawyers · v0.1
+  AI Brain for Dubai Lawyers · v2.0
 
   🙏 Welcome · أهلاً وسهلاً · خوش آمدید · स्वागत · Mabuhay
 ═══════════════════════════════════════════════════════════════════
   DIFC (offshore common-law) + Dubai Mainland (onshore civil-law)
   Pick: ailawfirm-dubai init --system difc|mainland|both
 ═══════════════════════════════════════════════════════════════════
-  Built on MemPalace (MIT — github.com/brain/brain)
+  Built on MemPalace (MIT — github.com/MemPalace/mempalace)
   Published by wolfgang_rush · $0 forever · your data stays here
   https://github.com/Wolfgangrush/ai-law-firm-dubai
 ═══════════════════════════════════════════════════════════════════
