@@ -1,27 +1,22 @@
 ---
 name: draft-with-docx
-description: Pair every drafted document with a Word (.docx) file. When the advocate asks for a draft — complaint, petition, affidavit, reply, plaint, sale-deed analysis, advisory note, opinion, anything filed or sent — produce BOTH the markdown AND the .docx in the same directory. Word is what the registry accepts and what clients open. Markdown is what the firm reads and diffs. Both must exist.
+description: Pair every drafted document with a Word (.docx) file. When the legal practitioner asks for a draft — claim form, particulars of claim, defence, witness statement, skeleton argument, advice, anything filed or sent — produce BOTH the markdown AND the .docx in the same directory. Word is what the registry accepts and what clients open. Markdown is what the firm reads and diffs. Both must exist.
 allowed-tools: Bash, Read, Write, Edit
 ---
 
 # /draft-with-docx — Every Draft Ships as .md + .docx
 
-The advocate's filing reality: Dubai-DIFC courts accept Word, not markdown. The firm reads markdown. Both audiences exist. So every drafted document produces two files, atomically, in the matter's drafts directory.
+The legal practitioner's filing reality: Dubai-DIFC courts accept Word, not markdown. The firm reads markdown. Both audiences exist. So every drafted document produces two files, atomically, in the matter's drafts directory.
 
 ## When this skill fires
 
 Any time the firm produces a written legal document:
 
-- Pleadings (complaint, plaint, written statement, replication, counter-claim)
-- Petitions (writ, SLP, review, curative, transfer, contempt)
-- Criminal pleadings (bail, anticipatory bail, 482 CrPC / 528 BNSS, revision, appeal)
-- Civil applications (Section 9 Arb, Section 11 Arb, Order 39 R.1-2, O.7 R.11)
-- Affidavits (verification, counter-affidavit, rejoinder)
-- Replies (to show-cause, notice, affidavit)
-- Notices (legal notice, Section 80 CPC, Section 138 NI demand)
-- Advisory notes, legal opinions, due-diligence reports
-- Sale deed analysis, title search, property reports
-- Tax forms (Form 35, Form 36, Section 263 reply, Section 148A objection)
+- Statements of case (claim form under RDC Part 7/Part 8, particulars of claim, defence, reply, counterclaim)
+- Applications (application notice, case management information sheet, jurisdiction challenge)
+- Evidence (witness statement, expert report)
+- Advocacy (skeleton argument, written submissions)
+- Other (advice/legal opinion, contract)
 
 If you wrote it for the matter, it gets paired.
 
@@ -52,7 +47,7 @@ If neither is available, install pandoc:
 brew install pandoc
 # Linux
 sudo apt-get install -y pandoc
-# Windows (advocate runs this themselves in PowerShell)
+# Windows (legal practitioner runs this themselves in PowerShell)
 winget install --id JohnMacFarlane.Pandoc
 ```
 
@@ -76,7 +71,7 @@ After writing both files, verify both exist:
 ls -la "<filename>.md" "<filename>.docx"
 ```
 
-Report to the advocate:
+Report to the legal practitioner:
 
 ```
 ✍️ Draft ready (paired):
@@ -96,7 +91,7 @@ The rule resolves the audience-mismatch by producing both, every time.
 
 ## Anti-patterns (do not do)
 
-- ❌ "Here's the draft in markdown. Run pandoc when you need a docx." — pushes friction onto the advocate at filing time
+- ❌ "Here's the draft in markdown. Run pandoc when you need a docx." — pushes friction onto the legal practitioner at filing time
 - ❌ Writing only the .docx and skipping the .md — the firm loses search/diff ability
-- ❌ Writing the .md, telling the advocate to convert later — they will forget; deadline pressure means it won't happen
+- ❌ Writing the .md, telling the legal practitioner to convert later — they will forget; deadline pressure means it won't happen
 - ❌ Producing the .docx in a different directory than the .md — breaks the matter folder convention
