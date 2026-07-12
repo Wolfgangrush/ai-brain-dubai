@@ -43,7 +43,7 @@ _RULES: list[tuple[list[str], Intent]] = [
             "reply",
             "rejoinder",
             "affidavit",
-            "plaint",
+            "claim form",
             "written statement",
         ],
         Intent.DRAFTING_NEED,
