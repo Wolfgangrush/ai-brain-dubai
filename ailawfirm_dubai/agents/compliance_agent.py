@@ -30,7 +30,18 @@ def handle(payload: str) -> dict:
             }
         )
 
-    if any(k in p for k in ["uae dpp", "federal data", "uae personal data"]):
+    if any(
+        k in p
+        for k in [
+            "uae dpp",
+            "federal data",
+            "uae personal data",
+            "federal personal data",
+            "uae federal",
+            "pdpl",
+            "federal decree",
+        ]
+    ):
         flags.append(
             {
                 "rule": "UAE Federal Decree-Law No. 45 of 2021 — Personal Data Protection",
