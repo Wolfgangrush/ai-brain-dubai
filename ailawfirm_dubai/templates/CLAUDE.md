@@ -36,7 +36,7 @@ If you cite a DIFC Courts authority ([2020] DIFC CA 001, [2020] DIFC CFI NNN, or
 
 ```
 ~/Desktop/<FIRM_NAME>/
-  └── <matter-folder>/                  e.g., munjewar-vs-mukhi-s138/
+  └── <matter-folder>/                  e.g., acme-fze-v-globex-dmcc-difc-claim/
       ├── matter.md                     The matter index — parties, court, case no, dates
       ├── docs/                         Source documents (PDFs, scans, originals)
       ├── drafts/                       Every draft, .md + .docx paired
