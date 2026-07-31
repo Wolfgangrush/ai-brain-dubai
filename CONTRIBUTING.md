@@ -5,7 +5,7 @@ Thanks for wanting to help. **AI Brain — Dubai (DIFC)** is open source (MIT). 
 ## Getting started
 
 ```bash
-git clone https://github.com/Wolfgangrush/ai-law-firm-dubai.git
+git clone https://github.com/Wolfgangrush/ai-brain-dubai.git
 cd ai-law-firm-dubai
 pip install -e ".[dev]"
 ```

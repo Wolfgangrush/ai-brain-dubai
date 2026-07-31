@@ -4,7 +4,7 @@
 
 If you discover a security vulnerability, please report via **GitHub Security Advisories** at:
 
-https://github.com/Wolfgangrush/ai-law-firm-dubai/security/advisories/new
+https://github.com/Wolfgangrush/ai-brain-dubai/security/advisories/new
 
 Or via private email: advrushikeshravindramahajan@gmail.com (please do NOT post vulnerabilities to public GitHub Issues).
 

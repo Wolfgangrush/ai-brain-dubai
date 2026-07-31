@@ -103,7 +103,7 @@ BigLaw firms have dual-system teams. Solo practitioners don't. We built this so 
 ### Step 2 — Install Python (one-time) + the tool
 
 ```bash
-pip install git+https://github.com/Wolfgangrush/ai-law-firm-dubai.git
+pip install git+https://github.com/Wolfgangrush/ai-brain-dubai.git
 ```
 
 ### Step 3 — Pick your system + Connect an AI brain
@@ -270,7 +270,7 @@ When a new version of AI Brain — Dubai · DIFC is published, you pull it in wi
 ailawfirm-dubai update
 ```
 
-Under the hood this runs `pip install --upgrade git+https://github.com/Wolfgangrush/ai-law-firm-dubai.git`. After it finishes, restart any open `ailawfirm-dubai` session so the new skills + prompts load.
+Under the hood this runs `pip install --upgrade git+https://github.com/Wolfgangrush/ai-brain-dubai.git`. After it finishes, restart any open `ailawfirm-dubai` session so the new skills + prompts load.
 
 ### Path 2 — Inside Claude Code
 
@@ -395,7 +395,7 @@ Ships AS-IS without warranty. See [LICENSE](LICENSE).
 
 ## 📞 Support
 
-- **Issues / bugs:** https://github.com/Wolfgangrush/ai-law-firm-dubai/issues
+- **Issues / bugs:** https://github.com/Wolfgangrush/ai-brain-dubai/issues
 - **Translation help:** [TRANSLATION_HELP_WANTED.md](TRANSLATION_HELP_WANTED.md) (Arabic native-PR · Urdu · Hindi · Tagalog welcome)
 - **DIFC-specific feature request?** Open an issue with `[difc]` label
 - **Mainland-specific feature request?** Open an issue with `[mainland]` label

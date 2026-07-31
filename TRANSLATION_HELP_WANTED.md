@@ -16,7 +16,7 @@ We ship 5 language guides. English is authoritative. The other 4 are community-m
 
 1. Read your language guide
 2. Fix any errors in legal terminology or natural phrasing
-3. Submit a PR to `https://github.com/Wolfgangrush/ai-law-firm-dubai`
+3. Submit a PR to `https://github.com/Wolfgangrush/ai-brain-dubai`
 
 ## Why these 5 languages?
 

@@ -38,9 +38,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Wolfgangrush/ai-law-firm-dubai"
-Repository = "https://github.com/Wolfgangrush/ai-law-firm-dubai"
-"Bug Tracker" = "https://github.com/Wolfgangrush/ai-law-firm-dubai/issues"
+Homepage = "https://github.com/Wolfgangrush/ai-brain-dubai"
+Repository = "https://github.com/Wolfgangrush/ai-brain-dubai"
+"Bug Tracker" = "https://github.com/Wolfgangrush/ai-brain-dubai/issues"
 "Upstream Engine" = "https://github.com/Wolfgangrush"
 
 [tool.setuptools.packages.find]

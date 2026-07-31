@@ -327,7 +327,7 @@ WELCOME_BANNER = r"""
 ═══════════════════════════════════════════════════════════════════
   Built on MemPalace (MIT — github.com/MemPalace/mempalace)
   Published by wolfgang_rush · $0 forever · your data stays here
-  https://github.com/Wolfgangrush/ai-law-firm-dubai
+  https://github.com/Wolfgangrush/ai-brain-dubai
 ═══════════════════════════════════════════════════════════════════
 """
 
