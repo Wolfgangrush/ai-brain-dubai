@@ -1,6 +1,6 @@
 """Tests for dubai_calendar_sync MCP tool — v0.1."""
 
-from ailawfirm_dubai.mcp_tools.calendar_sync import dubai_calendar_sync, DUBAI_TIMEZONE
+from aibrain_dubai.mcp_tools.calendar_sync import dubai_calendar_sync, DUBAI_TIMEZONE
 
 
 def test_calendar_sync_basic():

@@ -28,7 +28,7 @@
 ## Mainland UAE coverage approach
 Mainland UAE federal-law substantive content is delivered via:
 - Drafting templates in `_drafting_data/` (Mainland-tagged variants for contracts, pleadings, applications)
-- `ailawfirm_dubai.agents.system_switch_agent` (DIFC ↔ Mainland routing)
+- `aibrain_dubai.agents.system_switch_agent` (DIFC ↔ Mainland routing)
 - v0.2 will add Federal statute-text digests (Civil Code 1985, Commercial Transactions 2022, Penal 2021, PDPL 2021, Labour 2021, CPL 2022, Companies 2021)
 
 ## Authoritative sources used
@@ -43,7 +43,7 @@ Mainland UAE federal-law substantive content is delivered via:
 - DIFC Court Law: Dubai Law No 2 of 2025 consolidation — monitor further amendments
 
 ## Cross-references
-- Ontology: `ailawfirm_dubai/core/ontology.py` references all 15 statutes
+- Ontology: `aibrain_dubai/core/ontology.py` references all 15 statutes
 - Provenance: `KNOWLEDGE_PROVENANCE.md` cites all 15 statute files
 - Drafting templates: `_drafting_data/` covers DIFC + Mainland for contracts, pleadings, applications
 

@@ -41,7 +41,7 @@ Review the current conversation for:
 ### Step 2: Run 2-pass leak-check (above)
 
 ### Step 3: If passes leak-check, write session summary
-Save to `.ailawfirm-dubai/sessions/` with timestamp. Format:
+Save to `.aibrain-dubai/sessions/` with timestamp. Format:
 ```markdown
 # Session — YYYY-MM-DD HH:MM
 - Specialists used: [list]

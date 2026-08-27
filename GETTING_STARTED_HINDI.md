@@ -20,9 +20,9 @@ pip install -e .
 ## तुरंत शुरुआत
 
 ```bash
-ailawfirm-dubai init ~/matters --system both
-ailawfirm-dubai mine ~/matters
-ailawfirm-dubai search "आपकी खोज"
+aibrain-dubai init ~/matters --system both
+aibrain-dubai mine ~/matters
+aibrain-dubai search "आपकी खोज"
 ```
 
 ## समर्थित अदालतें (8 अदालतें)

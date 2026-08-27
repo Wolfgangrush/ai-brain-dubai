@@ -3,7 +3,7 @@
 ## In scope (v0.1 must-haves)
 
 - [x] Forked from MemPalace 3.0.0 (MIT)
-- [x] Package renamed to `ailawfirm_dubai`
+- [x] Package renamed to `aibrain_dubai`
 - [x] Dual-system package layout: `core/difc/` + `core/mainland/`
 - [x] pyproject.toml v0.1.0 with Dubai-DIFC metadata
 - [x] README with dual-system explanation + 5-language banner

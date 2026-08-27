@@ -6,7 +6,7 @@ The detection is already real; this locks (a) no 'lands v0.2+' placeholder note,
 (c) the real DIFC/UAE/AML detections still fire.
 """
 
-from ailawfirm_dubai.agents import compliance_agent
+from aibrain_dubai.agents import compliance_agent
 
 
 def test_difc_dpl_flag_with_concern():

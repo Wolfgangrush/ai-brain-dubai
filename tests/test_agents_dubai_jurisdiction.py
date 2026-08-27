@@ -10,7 +10,7 @@ import inspect
 import re
 
 
-from ailawfirm_dubai.agents import deadline_agent, drafting_agent, matter_agent
+from aibrain_dubai.agents import deadline_agent, drafting_agent, matter_agent
 
 FOREIGN_RESIDUE = re.compile(
     r"\b1963\b|CrPC|BNSS|\bSLP\b|\b482\b|indian-|ailawfirm[-_]india|"
@@ -88,7 +88,7 @@ class TestDraftingDubai:
 class TestMatterDubai:
     def test_store_path_is_dubai(self):
         src = inspect.getsource(matter_agent)
-        assert ".ailawfirm_dubai" in src
+        assert ".aibrain_dubai" in src
         assert ".ailawfirm-india" not in src and ".ailawfirm_singapore" not in src
 
     def test_add_then_list_roundtrip(self, tmp_path, monkeypatch):

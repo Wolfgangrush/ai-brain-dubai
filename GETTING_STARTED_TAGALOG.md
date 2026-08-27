@@ -20,9 +20,9 @@ pip install -e .
 ## Mabilis na Pagsisimula
 
 ```bash
-ailawfirm-dubai init ~/matters --system both
-ailawfirm-dubai mine ~/matters
-ailawfirm-dubai search "iyong paghahanap"
+aibrain-dubai init ~/matters --system both
+aibrain-dubai mine ~/matters
+aibrain-dubai search "iyong paghahanap"
 ```
 
 ## Mga Suportadong Hukuman (8 hukuman)

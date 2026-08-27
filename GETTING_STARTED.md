@@ -21,19 +21,19 @@ pip install -e .
 
 ```bash
 # 1. Set up your practice (pick your system)
-ailawfirm-dubai init ~/matters --system difc       # DIFC common-law only
-ailawfirm-dubai init ~/matters --system mainland    # Mainland civil-law only
-ailawfirm-dubai init ~/matters --system both        # Dual-system practice
+aibrain-dubai init ~/matters --system difc       # DIFC common-law only
+aibrain-dubai init ~/matters --system mainland    # Mainland civil-law only
+aibrain-dubai init ~/matters --system both        # Dual-system practice
 
 # 2. Mine your matters
-ailawfirm-dubai mine ~/matters
+aibrain-dubai mine ~/matters
 
 # 3. Search everything
-ailawfirm-dubai search "DIFC Contract Law amendment 2024"
-ailawfirm-dubai search "goAML filing requirements"
+aibrain-dubai search "DIFC Contract Law amendment 2024"
+aibrain-dubai search "goAML filing requirements"
 
 # 4. Check status
-ailawfirm-dubai status
+aibrain-dubai status
 ```
 
 ## Dual-System Switch

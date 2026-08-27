@@ -20,9 +20,9 @@ pip install -e .
 ## فوری آغاز
 
 ```bash
-ailawfirm-dubai init ~/matters --system both
-ailawfirm-dubai mine ~/matters
-ailawfirm-dubai search "آپ کی تلاش"
+aibrain-dubai init ~/matters --system both
+aibrain-dubai mine ~/matters
+aibrain-dubai search "آپ کی تلاش"
 ```
 
 ## سپورٹڈ کورٹس (8 عدالتیں)

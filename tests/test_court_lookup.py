@@ -1,6 +1,6 @@
 """Tests for dubai_court_lookup MCP tool — v0.1."""
 
-from ailawfirm_dubai.mcp_tools.court_lookup import dubai_court_lookup
+from aibrain_dubai.mcp_tools.court_lookup import dubai_court_lookup
 
 
 def test_lookup_difc_cfi_exact():

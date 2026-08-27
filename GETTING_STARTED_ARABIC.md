@@ -23,16 +23,16 @@ pip install -e .
 
 ```bash
 # 1. إعداد مكتبك (اختر نظامك)
-ailawfirm-dubai init ~/matters --system mainland    # القانون المدني للبر الرئيسي
-ailawfirm-dubai init ~/matters --system difc       # القانون العام لمركز دبي المالي
-ailawfirm-dubai init ~/matters --system both        # النظام المزدوج
+aibrain-dubai init ~/matters --system mainland    # القانون المدني للبر الرئيسي
+aibrain-dubai init ~/matters --system difc       # القانون العام لمركز دبي المالي
+aibrain-dubai init ~/matters --system both        # النظام المزدوج
 
 # 2. فهرسة ملفاتك
-ailawfirm-dubai mine ~/matters
+aibrain-dubai mine ~/matters
 
 # 3. البحث في كل شيء
-ailawfirm-dubai search "عقد تجاري"
-ailawfirm-dubai search "goAML"
+aibrain-dubai search "عقد تجاري"
+aibrain-dubai search "goAML"
 ```
 
 ## تبديل النظام

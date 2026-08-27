@@ -37,9 +37,9 @@ If either pass fails, display warning before proceeding.
 ### Step 2: System state check
 ```bash
 echo "Python: $(python3 --version 2>&1)"
-echo "Package: $(pip show ailawfirm_dubai 2>&1 | head -3)"
-echo "Data dir: $(ls -la ~/.ailawfirm-dubai/ 2>&1 | head -5)"
-echo "Config: $(cat ~/.ailawfirm-dubai/config.json 2>&1 | head -10)"
+echo "Package: $(pip show aibrain_dubai 2>&1 | head -3)"
+echo "Data dir: $(ls -la ~/.aibrain-dubai/ 2>&1 | head -5)"
+echo "Config: $(cat ~/.aibrain-dubai/config.json 2>&1 | head -10)"
 ```
 
 ### Step 3: Jurisdiction context
@@ -71,8 +71,8 @@ Display the Dubai-DIFC-specific legal framework:
 
 **System:**
 - Python: [version]
-- Package: ailawfirm_dubai [version]
-- Data: ~/.ailawfirm-dubai/ [status]
+- Package: aibrain_dubai [version]
+- Data: ~/.aibrain-dubai/ [status]
 
 **7 specialists online.**
 **DIFC Courts + Dubai Mainland Courts mapped. Dual-system (common-law + civil-law).**

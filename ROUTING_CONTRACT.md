@@ -11,12 +11,12 @@ limitation/deadline, drafting, DIFC-DPL / UAE PDPL / AML / Code-of-Conduct compl
 question of law) you MUST route it through the local brain and NEVER answer from your own model knowledge:
 
 ```
-python3 -m ailawfirm_dubai ask "<the user's question, verbatim>"
+python3 -m aibrain_dubai ask "<the user's question, verbatim>"
 ```
 
 Relay the brain's answer. The brain is AI-backed and grounded on a deterministic engine; it is the authority on
 correctness. Keep "AI can be wrong — verify before relying" on every answer. On "turn it on"/"start"/"boot" run
-`python3 -m ailawfirm_dubai reception` first. Only pure non-legal chit-chat may be answered directly.
+`python3 -m aibrain_dubai reception` first. Only pure non-legal chit-chat may be answered directly.
 
 ## Enforcement by host (be accurate — do not overstate)
 

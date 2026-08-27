@@ -3,7 +3,7 @@ requires = ["setuptools>=64"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "ailawfirm_dubai"
+name = "aibrain_dubai"
 version = "0.1.0"
 description = "AI Brain — Dubai-DIFC Solo edition. Dual-system practice OS (DIFC common-law + Mainland civil-law) with 5-language Gulf support. Built on local memory architecture."
 readme = "README.md"
@@ -44,13 +44,13 @@ Repository = "https://github.com/Wolfgangrush/ai-brain-dubai"
 "Upstream Engine" = "https://github.com/Wolfgangrush"
 
 [tool.setuptools.packages.find]
-include = ["ailawfirm_dubai*"]
+include = ["aibrain_dubai*"]
 
 [tool.setuptools.package-data]
-ailawfirm_dubai = ["templates/*.md", "templates/*.toml"]
+aibrain_dubai = ["templates/*.md", "templates/*.toml"]
 
 [project.scripts]
-ailawfirm-dubai = "ailawfirm_dubai:main"
+aibrain-dubai = "aibrain_dubai:main"
 
 [project.optional-dependencies]
 dev = ["pytest>=7.0", "build>=1.0", "twine>=4.0"]

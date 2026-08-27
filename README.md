@@ -110,12 +110,12 @@ pip install git+https://github.com/Wolfgangrush/ai-brain-dubai.git
 
 ```bash
 # Initialize for your practice
-ailawfirm-dubai init ~/matters --system difc       # DIFC offshore only
-ailawfirm-dubai init ~/matters --system mainland   # Mainland onshore only
-ailawfirm-dubai init ~/matters --system both       # Dual-system practice
+aibrain-dubai init ~/matters --system difc       # DIFC offshore only
+aibrain-dubai init ~/matters --system mainland   # Mainland onshore only
+aibrain-dubai init ~/matters --system both       # Dual-system practice
 
 # Connect local AI (ONE COMMAND)
-ailawfirm-dubai connect-local
+aibrain-dubai connect-local
 ```
 
 The connect-local command:
@@ -149,17 +149,17 @@ Three honest model options — see [MODEL_SETUP.md](MODEL_SETUP.md):
 
 **▶ Quickstart — the commands that now work:**
 ```bash
-python3 -m ailawfirm_dubai reception                 # turn it on: greeting + systems check + memory
-python3 -m ailawfirm_dubai ask "validate a case citation"
-python3 -m ailawfirm_dubai ask "which court has jurisdiction over my matter"
-python3 -m ailawfirm_dubai chat                      # interactive — type anything, it routes for you
-python3 -m ailawfirm_dubai recap                     # what you did last time
+python3 -m aibrain_dubai reception                 # turn it on: greeting + systems check + memory
+python3 -m aibrain_dubai ask "validate a case citation"
+python3 -m aibrain_dubai ask "which court has jurisdiction over my matter"
+python3 -m aibrain_dubai chat                      # interactive — type anything, it routes for you
+python3 -m aibrain_dubai recap                     # what you did last time
 ```
 Inside a host CLI (Claude / GLM / Codex) opened in this folder, just say **"turn it on"** — the receptionist greets you, Legal Consultant, and routes everything through the brain.
 
 
 ```bash
-ailawfirm-dubai
+aibrain-dubai
 ```
 
 Sample commands:
@@ -180,11 +180,11 @@ Sample commands:
 
 **Architecture — three pieces decide your privacy posture:**
 
-**(1) Local-only state.** Your matters, drafts, audit logs, calendar entries, and configuration live in `~/.ailawfirm_dubai_difc/`. Never uploaded by the tool. Never synced to a third-party cloud by the tool. No telemetry. No "anonymous usage statistics." The publisher operates zero infrastructure and cannot access this folder. Verifiable via `grep -ri "telemetry\|analytics\|requests.post\|urlopen" ailawfirm_dubai/` — should return only user-initiated cloud-LLM calls.
+**(1) Local-only state.** Your matters, drafts, audit logs, calendar entries, and configuration live in `~/.aibrain_dubai_difc/`. Never uploaded by the tool. Never synced to a third-party cloud by the tool. No telemetry. No "anonymous usage statistics." The publisher operates zero infrastructure and cannot access this folder. Verifiable via `grep -ri "telemetry\|analytics\|requests.post\|urlopen" aibrain_dubai/` — should return only user-initiated cloud-LLM calls.
 
 **(2) LLM backend — you choose.** The default `connect-local` command configures Ollama + Qwen3 to run the language model on your laptop (truly nothing leaves; UAE PDPL Article 22 + DIFC-DPL Article 26 are not triggered in this configuration because no cross-border transfer occurs). If you opt into a cloud-LLM tier (DeepSeek / Claude / Gemini) for quality reasons, see the tier table above for cost + privacy trade-offs.
 
-**(3) Pseudonymisation Gateway — always-on for cloud mode.** When you configure a cloud-LLM provider in `~/.ailawfirm_dubai_difc/config.json`, the internalised `PseudonymisationGateway` (source: `ailawfirm_dubai/pseudonymisation.py`) automatically substitutes real names, government IDs (Emirates ID · Trade License · Aadhaar for Indian-diaspora matters), contact identifiers (phone · email), and case references (DIFC CFI/CA/Cassation/SCT numbers · Mainland Dubai Court file numbers) with deterministic placeholders BEFORE the prompt leaves your machine. The placeholder ↔ original map lives in memory only (never written to disk; destroyed when the gateway goes out of scope). Cloud vendors see only the abstract structure of the matter; the user sees real values restored in the response.
+**(3) Pseudonymisation Gateway — always-on for cloud mode.** When you configure a cloud-LLM provider in `~/.aibrain_dubai_difc/config.json`, the internalised `PseudonymisationGateway` (source: `aibrain_dubai/pseudonymisation.py`) automatically substitutes real names, government IDs (Emirates ID · Trade License · Aadhaar for Indian-diaspora matters), contact identifiers (phone · email), and case references (DIFC CFI/CA/Cassation/SCT numbers · Mainland Dubai Court file numbers) with deterministic placeholders BEFORE the prompt leaves your machine. The placeholder ↔ original map lives in memory only (never written to disk; destroyed when the gateway goes out of scope). Cloud vendors see only the abstract structure of the matter; the user sees real values restored in the response.
 
 **⚠️ UAE PDPL Article 22 + DIFC-DPL Article 26 in cloud mode.** Both regimes restrict cross-border transfer of personal data. Gateway sanitisation supports your safeguard posture (the data crossing the border is structurally pseudonymised — meaningful technical measure) but does NOT discharge:
 - **Federal Decree-Law 45/2021 Article 22** — requires either (a) adequate-jurisdiction destination per UAE Data Office determination, OR (b) standard contractual provisions, OR (c) explicit consent, OR (d) other lawful basis under Article 22.
@@ -235,7 +235,7 @@ If your matter is:
 - **PDPL special-category data / health / criminal record / political opinion** → Stay in `connect-local` (Ollama + Qwen3) mode. Do not opt into any cloud-LLM tier for these matters; do not use free-tier Gemini.
 - **State secrets / classified material / under-seal court orders** → Stay in `connect-local` (Ollama + Qwen3) mode. For physically air-gapped networks where the pip-install / model-download / auto-update paths are also prohibited, await the v0.3+ signed offline-install bundle below.
 
-The firm's audit log captures every API call (timestamp, agent, prompt-summary, output-summary) at `~/.ailawfirm_dubai_difc/audit_logs/`. Logs never leave your machine. They are your professional-conduct compliance trail.
+The firm's audit log captures every API call (timestamp, agent, prompt-summary, output-summary) at `~/.aibrain_dubai_difc/audit_logs/`. Logs never leave your machine. They are your professional-conduct compliance trail.
 
 ### v0.3+ roadmap
 
@@ -258,8 +258,8 @@ Tracked at: [drafting-agents-core issues](https://github.com/Wolfgangrush/drafti
 ## 📁 Where your data lives
 
 ```
-~/.ailawfirm-dubai/                  ← Mac/Linux
-C:\Users\YourName\.ailawfirm-dubai\  ← Windows
+~/.aibrain-dubai/                  ← Mac/Linux
+C:\Users\YourName\.aibrain-dubai\  ← Windows
 ├── palace/                          ← all matter/client/citation memory (ChromaDB)
 ├── config.json                      ← your settings (AI provider · system · timezone · prefs)
 ├── calendars/                       ← generated .ics feeds for iPhone/Outlook subscribe
@@ -277,10 +277,10 @@ When a new version of AI Brain — Dubai · DIFC is published, you pull it in wi
 ### Path 1 — Plain terminal
 
 ```
-ailawfirm-dubai update
+aibrain-dubai update
 ```
 
-Under the hood this runs `pip install --upgrade git+https://github.com/Wolfgangrush/ai-brain-dubai.git`. After it finishes, restart any open `ailawfirm-dubai` session so the new skills + prompts load.
+Under the hood this runs `pip install --upgrade git+https://github.com/Wolfgangrush/ai-brain-dubai.git`. After it finishes, restart any open `aibrain-dubai` session so the new skills + prompts load.
 
 ### Path 2 — Inside Claude Code
 
@@ -300,7 +300,7 @@ Type:
 /update
 ```
 
-Same outcome — Gemini calls `ailawfirm-dubai update` for you.
+Same outcome — Gemini calls `aibrain-dubai update` for you.
 
 ### When to update
 
@@ -312,7 +312,7 @@ Same outcome — Gemini calls `ailawfirm-dubai update` for you.
 
 - Your matter folders (`~/Desktop/<your-firm>/<matter>/...`)
 - Your project-root `CLAUDE.md` (your customisations always win)
-- Your `~/.ailawfirm-dubai/` config + palace data
+- Your `~/.aibrain-dubai/` config + palace data
 - Your chosen AI model setup (Ollama · DeepSeek · Claude · Gemini)
 
 Only the firm's installed Python code, skills, and template files refresh. Your practice is unaffected.
@@ -322,7 +322,7 @@ Only the firm's installed Python code, skills, and template files refresh. Your 
 If a new version updates the template `CLAUDE.md` (the firm's standing rules), your project-root `CLAUDE.md` is preserved because your customisations always win. To see what changed in the template after an update:
 
 ```
-diff CLAUDE.md "$(python3 -c 'import ailawfirm_dubai, os; print(os.path.join(os.path.dirname(ailawfirm_dubai.__file__), "templates/CLAUDE.md"))')"
+diff CLAUDE.md "$(python3 -c 'import aibrain_dubai, os; print(os.path.join(os.path.dirname(aibrain_dubai.__file__), "templates/CLAUDE.md"))')"
 ```
 
 Review the diff and merge what you want into your own `CLAUDE.md`.
@@ -338,7 +338,7 @@ Review the diff and merge what you want into your own `CLAUDE.md`.
 - **v0.1.0** *(shipped)* — bootstrap: dual-system ontology · 11-intent brain (with SYSTEM_SWITCH) · 7 specialist agents (4 live · 3 stubs) · 3 working MCP tools (court · citation · calendar) · 5-language onboarding (English · Arabic · Urdu · Hindi · Tagalog) · connect-local one-command CLI · LEGAL_EXPOSURE_PLAYBOOK v0.1 compliance
 - **v0.2 — knowledge layer** *(shipped 2026-05-28)* — **81 dual-track drafting templates** in `_drafting_data/` covering DIFC + Mainland + SHARED + FOREIGN-LAW-PRACTICE: (a) DIFC contracts + pleadings + motions + court forms; (b) Mainland contracts + pleadings + motions + court forms; (c) **full 13-category litigation backbone** across both systems where applicable — disclosure dual-track (DIFC RDC Part 28 + Mainland FDL 42/2022) · expert evidence dual-track (DIFC RDC Part 31 + Mainland Khabir) · default judgment dual-track (DIFC + Mainland) · enforcement dual-track (DIFC Execution + TPDO + Charging Order + DIFC-Dubai Protocol; Mainland Execution Court + Foreign Judgment Recognition) · DIFC injunctions (freezing Mareva + without-notice) · counsel briefing SHARED · Mainland Federal Court judicial review · DIFC trial documentation (bundle + chronology + closing) · Mainland hearings memorandum · ADR SHARED (mediation + Singapore Convention + WP/Calderbank/RDC Part 36) · dual-track insolvency (DIFC Insolvency Law 2019 + Mainland FDL 51/2023) · tribunals (DIFC SCT + Mainland Labour MoHRE + RDSC Real Estate) · DIAC arbitration + Award Set-Aside/NYC enforcement.
 - **v0.2 — statute knowledge layer** *(shipped 2026-05-29)* — **24 statute digests** in `_statute_corpus/` covering the full dual-track backbone: (a) **15 DIFC** instruments — Contract Law 2004 · Employment Law 2019 · Companies Law 2018 · Data Protection Law 2020 · Insolvency Law 2019 · Arbitration Law 2008 · Court Law 2004 · RDC Rules · Regulatory Law 2004 · Law of Obligations 2005 · Personal Property Law 2005 · Real Property Law 2018 · Trust Law 2018 · Digital Assets Law 2024 · Conflicts Decree 19/29; (b) **9 Mainland UAE Federal** instruments — Civil Code (Federal Law 5/1985) · Commercial Code (FDL 50/2022) · Civil Procedure Law (FDL 42/2022) · Penal Code (FDL 31/2021) · Evidence Law (FDL 35/2022) · Labour Law (FDL 33/2021) · Commercial Companies Law (FDL 32/2021) · Personal Data Protection Law (FDL 45/2021) · AML Law (FDL 20/2018, 2025 amendments).
-- **v0.1.1 — Pseudonymisation Gateway** *(shipped 2026-05-29)* — internalised at `ailawfirm_dubai/pseudonymisation.py`; sanitises PII before any cloud-LLM call. Standalone source at [pseudonymisation-gateway](https://github.com/Wolfgangrush/pseudonymisation-gateway).
+- **v0.1.1 — Pseudonymisation Gateway** *(shipped 2026-05-29)* — internalised at `aibrain_dubai/pseudonymisation.py`; sanitises PII before any cloud-LLM call. Standalone source at [pseudonymisation-gateway](https://github.com/Wolfgangrush/pseudonymisation-gateway).
 - **v0.2 — frontend / UX layer** *(in progress)* — matter dashboard · goAML reporting helper
 - **v0.3** *(following milestone)* — **firm mode** for multi-lawyer dual-system practices · role/permission · conflict-check across systems · trust-account / client-account compliance · Decree 19 of 2016 shared-jurisdiction handling
 - **v0.4+** — DIFC Courts website / UAE Federal Legal Gazette cross-reference · ADGM bridge (Abu Dhabi) · Apple EventKit native · CalDAV bidirectional sync · deeper Cassation precedent search · Federal Cassation Court templates · DIFC Wills + Probate · Family / Personal Status Court (Sharia) · Mainland Property Law beyond RDSC

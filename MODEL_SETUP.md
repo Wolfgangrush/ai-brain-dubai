@@ -54,7 +54,7 @@ The tool stores everything on your laptop. The AI model you connect determines y
 # v0.1 manual setup:
 brew install ollama
 ollama pull qwen3:14b
-# Edit ~/.ailawfirm-dubai/config.json with ollama provider
+# Edit ~/.aibrain-dubai/config.json with ollama provider
 ```
 
 ### Manual install
@@ -72,7 +72,7 @@ Alternative models:
 - `ollama pull llama3.3:8b` — 5 GB · Meta's model
 - `ollama pull mistral:7b` — 4 GB · European model
 
-Edit `~/.ailawfirm-dubai/config.json`:
+Edit `~/.aibrain-dubai/config.json`:
 
 ```json
 {

@@ -1,6 +1,6 @@
 """Tests for dubai_citation_validator MCP tool — v0.1."""
 
-from ailawfirm_dubai.mcp_tools.citation_validator import dubai_citation_validator
+from aibrain_dubai.mcp_tools.citation_validator import dubai_citation_validator
 
 
 # DIFC tests

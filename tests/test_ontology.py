@@ -1,6 +1,6 @@
 """Tests for Dubai-DIFC ontology module — v0.1."""
 
-from ailawfirm_dubai.core.ontology import (
+from aibrain_dubai.core.ontology import (
     System,
     MatterType,
     DubaiCourt,

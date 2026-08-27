@@ -1,7 +1,7 @@
 """Tests for Dubai-DIFC brain classifier — v0.1."""
 
-from ailawfirm_dubai.brain.classifier import classify
-from ailawfirm_dubai.brain.intents import Intent
+from aibrain_dubai.brain.classifier import classify
+from aibrain_dubai.brain.intents import Intent
 
 
 def test_classify_system_switch_to_difc():

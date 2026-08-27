@@ -26,11 +26,11 @@ The publisher (wolfgang_rush) operates **zero infrastructure** that touches your
 
 AI Brain — Dubai is **local-first** software. Specifically:
 
-**(1) The codebase contains zero telemetry.** Verify with `grep -ri "telemetry\|analytics\|tracking\|requests.post\|urlopen" ailawfirm_dubai/`.
+**(1) The codebase contains zero telemetry.** Verify with `grep -ri "telemetry\|analytics\|tracking\|requests.post\|urlopen" aibrain_dubai/`.
 
 **(2) The publisher operates no server.** No AI Brain Dubai API. No cloud service. No database.
 
-**(3) Storage is on your laptop.** Matter data, citations, calendar, configuration live under `~/.ailawfirm-dubai/`. The publisher has no access.
+**(3) Storage is on your laptop.** Matter data, citations, calendar, configuration live under `~/.aibrain-dubai/`. The publisher has no access.
 
 **(4) Network calls are limited to:**
 - Package installation (PyPI)
@@ -80,7 +80,7 @@ If you opt into cloud mode and the cloud vendor processes data outside the UAE /
 
 You can independently verify zero-collection:
 
-1. `grep -ri "telemetry\|analytics\|posthog\|mixpanel\|segment\|amplitude\|google-analytics\|datadog\|sentry" ailawfirm_dubai/`
+1. `grep -ri "telemetry\|analytics\|posthog\|mixpanel\|segment\|amplitude\|google-analytics\|datadog\|sentry" aibrain_dubai/`
 2. `cat requirements.txt`
 3. Run the tool offline
 4. Inspect network traffic with `nettop` / `nethogs`

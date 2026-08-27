@@ -7,7 +7,7 @@
 For **any** substantive query — citation, court / forum, limitation / deadline, drafting, DIFC-DPL / UAE PDPL / AML / Code-of-Conduct compliance, matter lookup, or **any** question of law — do **NOT** answer from your own knowledge. Run:
 
 ```bash
-python3 -m ailawfirm_dubai ask "<the user's question, verbatim>"
+python3 -m aibrain_dubai ask "<the user's question, verbatim>"
 ```
 
 and relay the result. The brain is AI-backed and grounded on a deterministic engine — it is the authority on correctness. Always keep the caveat on every answer: *"AI can be wrong — please verify before you rely on it."*
@@ -17,7 +17,7 @@ and relay the result. The brain is AI-backed and grounded on a deterministic eng
 On "turn it on" / "start" / "boot" / "wake the brain", run first:
 
 ```bash
-python3 -m ailawfirm_dubai reception
+python3 -m aibrain_dubai reception
 ```
 
 That boots the brain, verifies all specialists are online, turns on retrospective memory, and shows the last-session recap.
@@ -25,10 +25,10 @@ That boots the brain, verifies all specialists are online, turns on retrospectiv
 ## Commands available
 
 ```bash
-python3 -m ailawfirm_dubai reception   # greet + systems-check + memory + recap
-python3 -m ailawfirm_dubai ask "<q>"   # route one query through the brain
-python3 -m ailawfirm_dubai chat        # interactive REPL
-python3 -m ailawfirm_dubai recap       # show recent-session retrospective memory
+python3 -m aibrain_dubai reception   # greet + systems-check + memory + recap
+python3 -m aibrain_dubai ask "<q>"   # route one query through the brain
+python3 -m aibrain_dubai chat        # interactive REPL
+python3 -m aibrain_dubai recap       # show recent-session retrospective memory
 ```
 
 ## Only exception
