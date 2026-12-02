@@ -45,8 +45,8 @@ echo "Config: $(cat ~/.aibrain-dubai/config.json 2>&1 | head -10)"
 ### Step 3: Jurisdiction context
 Display the Dubai-DIFC-specific legal framework:
 - **DIFC Courts** (offshore, common-law, English-language) + **Dubai Mainland Courts** (onshore, civil-law, Arabic-language)
-- **Statutes:** DIFC Law No. 10 of 2004, DIFC Courts Law, DIFC Data Protection Law 2020, UAE Civil Code, UAE Federal Law No. 11 of 1992 (Civil Procedure), UAE Federal Law No. 18 of 1993 (Commercial Transactions)
-- **Arbitration:** DIFC-LCIA, DIAC, UAE Federal Arbitration Law (Federal Law No. 6 of 2018)
+- **Statutes:** DIFC Law No. 10 of 2004, DIFC Courts Law, DIFC Data Protection Law 2020, UAE Civil Code, UAE Federal Decree-Law No. 42 of 2022 (Civil Procedure), UAE Federal Decree-Law No. 50 of 2022 (Commercial Transactions)
+- **Arbitration:** DIAC, UAE Federal Arbitration Law (Federal Law No. 6 of 2018)
 - **Regulatory:** DIFC Academy of Law, UAE Ministry of Justice, DFSA
 
 ### Step 4: Specialists available

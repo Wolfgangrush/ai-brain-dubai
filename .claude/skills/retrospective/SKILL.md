@@ -35,7 +35,7 @@ grep -rniE 'YOUR_PERSONAL_VS_BUSINESS_MARKER_HERE' --include="*.md" --include="*
 Review the current conversation for:
 - Which specialists were invoked (Receptionist, Matter Manager, Citation Clerk, Court Registrar, Drafting Assistant, Compliance Officer, Deadline Tracker)
 - What legal domains were touched (DIFC common-law, Dubai Mainland civil-law, arbitration, DIFC Data Protection, UAE Civil Code, corporate, finance, real estate)
-- What courts or jurisdictions were referenced (DIFC Courts, Dubai Mainland Courts, DIFC-LCIA, DIAC)
+- What courts or jurisdictions were referenced (DIFC Courts, Dubai Mainland Courts, DIAC)
 - Any errors or blockers encountered
 
 ### Step 2: Run 2-pass leak-check (above)
