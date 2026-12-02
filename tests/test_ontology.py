@@ -108,3 +108,13 @@ def test_calendar_event_matter_link():
         matter_id="DIFC-CFI-2026-001",
     )
     assert e.matter_id == "DIFC-CFI-2026-001"
+
+
+def test_difc_sct_limit_is_aed_500k():
+    assert "AED 500k" in MatterType.DIFC_SMALL_CLAIMS.value
+    assert "USD" not in MatterType.DIFC_SMALL_CLAIMS.value
+
+
+def test_no_difc_cassation_court():
+    assert not hasattr(DubaiCourt, "DIFC_CASSATION")
+    assert all("DIFC Court of Cassation" not in c.value for c in DubaiCourt)

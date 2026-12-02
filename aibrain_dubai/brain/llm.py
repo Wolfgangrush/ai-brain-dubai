@@ -561,7 +561,7 @@ def _cloud_complete(system, user, max_tokens, timeout, provider):
     # Guard on isatty(): only print the raw candidates to a REAL interactive terminal.
     # If stderr is redirected to a file (daemon/CI/`2>log`), we do NOT print the names --
     # the PII-free audit log still records that residue occurred (count + hashes), so
-    # nothing raw ever lands on disk (C1).
+    # raw residue names are not written to the audit log (C1).
     if _disc.get("residue") and _sys.stderr.isatty():
         print(
             f"⚠️  pseudonymisation: {len(_disc['residue'])} item(s) may not be fully "

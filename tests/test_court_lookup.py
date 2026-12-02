@@ -8,13 +8,15 @@ def test_lookup_difc_cfi_exact():
     assert r["found"] is True
     assert r["system"] == "DIFC"
     assert r["language_of_proceedings"] == "en"
+    assert "AED 500k" in r["pecuniary_limit"]
 
 
 def test_lookup_difc_sct_fuzzy():
     r = dubai_court_lookup("Small Claims Tribunal")
     assert r["found"] is True
     assert r["matched_enum"] == "DIFC_SCT"
-    assert r["pecuniary_limit"] == "USD 500,000"
+    assert r["pecuniary_limit"] == "AED 500,000"
+    assert "AED 500,000" in r["jurisdiction_class"]
 
 
 def test_lookup_dubai_cfi_fuzzy():
@@ -33,8 +35,7 @@ def test_lookup_rental_disputes():
 
 def test_lookup_difc_cassation():
     r = dubai_court_lookup("DIFC Court of Cassation")
-    assert r["found"] is True
-    assert r["tier"] == "apex"
+    assert r["found"] is False
 
 
 def test_lookup_unknown_returns_not_found():

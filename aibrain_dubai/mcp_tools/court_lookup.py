@@ -2,7 +2,7 @@
 dubai_court_lookup MCP tool — v0.1.
 
 Resolves a court name (fuzzy) to structured court info.
-v0.1 covers 8 court stubs: 4 DIFC + 4 Mainland.
+v0.1 covers 7 court stubs: 3 DIFC + 4 Mainland.
 Each stub has system field (DIFC or MAINLAND) and language_of_proceedings.
 
 PROVENANCE: CITED:01-court-hierarchy.md, 02-difc-court-law.md,
@@ -23,7 +23,7 @@ _COURT_INFO: dict[DubaiCourt, dict] = {
         "language_of_proceedings": "en",
         "jurisdiction_class": "original civil + commercial + employment + insolvency",
         "procedural_code": "Rules of the DIFC Courts (RDC)",
-        "pecuniary_limit": "Unlimited (CFI); Small Claims Tribunal < USD 500k",
+        "pecuniary_limit": "Unlimited (CFI); Small Claims Tribunal < AED 500k",
     },
     DubaiCourt.DIFC_CA: {
         "name": "DIFC Court of Appeal",
@@ -35,25 +35,15 @@ _COURT_INFO: dict[DubaiCourt, dict] = {
         "procedural_code": "Rules of the DIFC Courts (RDC) Part 44",
         "pecuniary_limit": None,
     },
-    DubaiCourt.DIFC_CASSATION: {
-        "name": "DIFC Court of Cassation",
-        "location": "DIFC, Dubai, UAE",
-        "tier": "apex",
-        "system": "DIFC",
-        "language_of_proceedings": "en",
-        "jurisdiction_class": "final appeal on points of law only",
-        "procedural_code": "Rules of the DIFC Courts (RDC)",
-        "pecuniary_limit": None,
-    },
     DubaiCourt.DIFC_SCT: {
         "name": "DIFC Small Claims Tribunal",
         "location": "DIFC, Dubai, UAE",
         "tier": "tribunal",
         "system": "DIFC",
         "language_of_proceedings": "en",
-        "jurisdiction_class": "claims < USD 500,000; employment claims (any value)",
+        "jurisdiction_class": "claims < AED 500,000; employment claims (any value)",
         "procedural_code": "RDC Part 53 — Small Claims Tribunal Rules",
-        "pecuniary_limit": "USD 500,000",
+        "pecuniary_limit": "AED 500,000",
     },
     # Mainland Courts
     DubaiCourt.DUBAI_CFI: {

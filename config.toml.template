@@ -11,8 +11,8 @@ timezone = "Asia/Dubai"
 [paths]
 statute_corpus = "../dubai-difc/_statute_corpus/"
 drafting_corpus = "../dubai-difc/_drafting_data/"
-audit_log_dir = "~/.ailawfirm_dubai_difc/audit_logs/"
-matter_root = "~/.ailawfirm_dubai_difc/matters/"
+audit_log_dir = "~/.aibrain-dubai/audit_logs/"
+matter_root = "~/.aibrain-dubai/matters/"
 
 [llm]
 provider = "claude"                                     # v0.1 only supports claude

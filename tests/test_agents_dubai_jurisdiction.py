@@ -88,7 +88,8 @@ class TestDraftingDubai:
 class TestMatterDubai:
     def test_store_path_is_dubai(self):
         src = inspect.getsource(matter_agent)
-        assert ".aibrain_dubai" in src
+        assert ".aibrain-dubai" in src
+        assert ".aibrain_dubai" not in src  # F-08: one store dir, ~/.aibrain-dubai/
         assert ".ailawfirm-india" not in src and ".ailawfirm_singapore" not in src
 
     def test_add_then_list_roundtrip(self, tmp_path, monkeypatch):

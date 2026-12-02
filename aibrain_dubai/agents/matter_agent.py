@@ -1,6 +1,6 @@
 """Matter agent — DIFC/Dubai matters store (pure stdlib JSON).
 
-Stores matters at ``~/.aibrain_dubai/matters.json`` and exposes a tiny
+Stores matters at ``~/.aibrain-dubai/matters.json`` and exposes a tiny
 command surface:
 
   - ``add matter <name>`` / ``new matter <name>``  -> upsert {name, note, updated(UTC ISO)}
@@ -21,7 +21,7 @@ AGENT = "matter_agent"
 STATUS = "ok"
 
 # Module-level, mandated by spec — referenced by tests via monkeypatch.
-_STORE_PATH = Path(os.path.expanduser("~/.aibrain_dubai/matters.json"))
+_STORE_PATH = Path(os.path.expanduser("~/.aibrain-dubai/matters.json"))
 
 _ADD_RE = re.compile(r"^(?:add|new)\s+matter\s+(.+?)\s*$", re.I)
 _LIST_RE = re.compile(r"^(?:list|show|my)\s+matters\s*$", re.I)

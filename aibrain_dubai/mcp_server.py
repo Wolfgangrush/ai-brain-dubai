@@ -689,7 +689,7 @@ TOOLS = {
         "handler": tool_diary_read,
     },
     "dubai_court_lookup": {
-        "description": "Look up a Dubai court by name (fuzzy match). Returns court type, system (DIFC or Mainland), language of proceedings, jurisdiction class, location, and applicable procedural code. v0.1 covers 8 courts: DIFC CFI, DIFC CA, DIFC Cassation, DIFC SCT, Dubai CFI, Dubai CA, Dubai Cassation, Rental Disputes Center.",
+        "description": "Look up a Dubai court by name (fuzzy match). Returns court type, system (DIFC or Mainland), language of proceedings, jurisdiction class, location, and applicable procedural code. v0.1 covers 7 courts: DIFC CFI, DIFC CA, DIFC SCT, Dubai CFI, Dubai CA, Dubai Cassation, Rental Disputes Center.",
         "input_schema": {
             "type": "object",
             "properties": {

@@ -46,6 +46,16 @@ def _ensure_dir() -> None:
     """Create the memory directory if missing. Never raises."""
     try:
         MEMORY_DIR.mkdir(parents=True, exist_ok=True)
+        try:
+            os.chmod(MEMORY_DIR, 0o700)
+        except OSError:
+            pass
+        sessions_parent = Path(SESSIONS_FILE).parent
+        sessions_parent.mkdir(parents=True, exist_ok=True)
+        try:
+            os.chmod(sessions_parent, 0o700)
+        except OSError:
+            pass
     except Exception:
         # EACCES, ENOSPC, ENOTDIR, weird NFS — silently skip; callers will no-op.
         pass
@@ -164,7 +174,7 @@ def log_interaction(query: str, response: dict) -> None:
     Schema written:
         {
             "ts":      "2026-07-04T05:40:00+00:00",   # UTC ISO-8601
-            "query":   "<the advocate's question, verbatim>",
+            "query":   "<the advocate's question, sanitized via PseudonymisationGateway>",
             "intent":  "<response.get('intent', 'unknown')>",
             "agent":   "<response.get('agent',  '?'     )>",
             "ok":      <bool>,
@@ -209,18 +219,29 @@ def log_interaction(query: str, response: dict) -> None:
             result_payload = None
         summary = _summary_from_result(result_payload)
 
+        from aibrain_dubai.pseudonymisation import PseudonymisationGateway
+
+        gw = PseudonymisationGateway()
+        sanitized_query, _ = gw.sanitize(q)
+        sanitized_summary, _ = gw.sanitize(summary) if summary else ("", None)
+
         record = {
             "ts": _now_iso(),
-            "query": q,
+            "query": sanitized_query,
             "intent": intent,
             "agent": agent,
             "ok": ok_flag,
-            "summary": summary,
+            "summary": sanitized_summary,
         }
 
         _ensure_dir()
-        with open(SESSIONS_FILE, "a", encoding="utf-8") as fh:
+        fd = os.open(SESSIONS_FILE, os.O_WRONLY | os.O_CREAT | os.O_APPEND, 0o600)
+        with os.fdopen(fd, "a", encoding="utf-8") as fh:
             fh.write(json.dumps(record, ensure_ascii=False) + "\n")
+        try:
+            os.chmod(SESSIONS_FILE, 0o600)
+        except OSError:
+            pass
     except Exception:
         # Absolute last-resort safety net — logging must never break the brain.
         return None

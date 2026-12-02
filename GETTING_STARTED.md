@@ -6,7 +6,7 @@
 
 ## What is this?
 
-A free, local-first practice OS for Dubai solo advocates. It ingests your case files, research notes, and client communications — and makes them instantly searchable. Think of it as your personal legal search engine that never leaves your machine.
+A free, local-first practice OS for Dubai solo advocates. It ingests your case files, research notes, and client communications — and makes them instantly searchable. Your search index and matter files are stored locally on your machine; if you connect a cloud AI model (such as Claude or Gemini), any case documents or un-masked text sent to that model are seen by the provider (including real names, numbers, and figures), so remove or mask client identifiers before loading documents if confidentiality requires it (you can use `pseudonymisation-gateway` by hand as an optional manual step).
 
 **One City, Two Systems** — Dubai's unique legal landscape: DIFC offshore (common-law, English) + Dubai Mainland (onshore civil-law, Arabic) — in one tool. Pick your system at init: `--system difc`, `--system mainland`, or `--system both`.
 
@@ -49,7 +49,7 @@ You can switch between DIFC and Mainland mid-session:
 ## What v0.1 Can Do
 
 - **Search** your matters with exact-word matching
-- **Look up courts** — 8 Dubai court stubs (DIFC CFI, DIFC CA, DIFC Cassation, DIFC SCT, Dubai CFI, Dubai CA, Dubai Cassation, RDC)
+- **Look up courts** — 7 Dubai court stubs (DIFC CFI, DIFC CA, DIFC SCT, Dubai CFI, Dubai CA, Dubai Cassation, RDC)
 - **Validate citations** — DIFC style (`[2024] DIFC CFI 234`) and Mainland style (`Case 456 2023 (Dubai CFI)`)
 - **Generate calendar events** — ICS format, Asia/Dubai UTC+4
 - **Flag compliance** — goAML, DPL, CLPD, UAE DPP keyword detection

@@ -53,7 +53,7 @@
 # === CONFIGURATION ===
 
 SAVE_INTERVAL=15  # Save every N human messages (adjust to taste)
-STATE_DIR="$HOME/.brain/hook_state"
+STATE_DIR="$HOME/.aibrain-dubai/hook_state"
 mkdir -p "$STATE_DIR"
 
 # Optional: set to the directory you want auto-ingested on each save trigger.

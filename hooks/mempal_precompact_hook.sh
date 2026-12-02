@@ -46,7 +46,7 @@
 # Set BRAIN_DIR below if you want the hook to auto-ingest before compaction.
 # Leave blank to rely on the AI's own save instructions.
 
-STATE_DIR="$HOME/.brain/hook_state"
+STATE_DIR="$HOME/.aibrain-dubai/hook_state"
 mkdir -p "$STATE_DIR"
 
 # Optional: set to the directory you want auto-ingested before compaction.

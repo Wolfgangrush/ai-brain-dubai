@@ -35,7 +35,7 @@ class MatterType(Enum):
 
     # DIFC
     DIFC_CIVIL = "DIFC Civil Claim (CFI)"
-    DIFC_SMALL_CLAIMS = "DIFC Small Claims (under USD 500k)"
+    DIFC_SMALL_CLAIMS = "DIFC Small Claims (under AED 500k)"
     DIFC_ARBITRATION = "DIFC Arbitration"
     DIFC_INSOLVENCY = "DIFC Insolvency Petition"
     DIFC_EMPLOYMENT = "DIFC Employment Claim"
@@ -57,7 +57,6 @@ class DubaiCourt(Enum):
     # DIFC
     DIFC_CFI = "DIFC Court of First Instance"
     DIFC_CA = "DIFC Court of Appeal"
-    DIFC_CASSATION = "DIFC Court of Cassation"
     DIFC_SCT = "DIFC Small Claims Tribunal"
     # Mainland
     DUBAI_CFI = "Dubai Court of First Instance"

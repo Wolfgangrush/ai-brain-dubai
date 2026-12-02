@@ -26,7 +26,7 @@ def handle(payload: str) -> dict:
             "system": "DIFC",
             "language": "English",
             "law": "Common-law",
-            "courts": "DIFC CFI · CA · Cassation · SCT",
+            "courts": "DIFC CFI · CA · SCT",
             "note": "DIFC context active — DIFC statutes, English proceedings",
         }
     elif any(k in p for k in ["mainland", "onshore", "civil law", "arabic"]):

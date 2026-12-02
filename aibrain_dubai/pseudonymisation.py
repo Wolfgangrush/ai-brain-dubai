@@ -15,9 +15,10 @@ Architecture:
        ↓
     Cloud response (with placeholders) → de-pseudonymise → USER SEES real names
 
-The placeholder map lives in memory ONLY (session-scoped, destroyed on exit).
-NEVER written to disk. Cloud vendor NEVER sees a real name, Aadhaar, PAN,
-GSTIN, phone, email, case number, or specific date.
+The placeholder map lives in memory ONLY (session-scoped, destroyed on exit) and
+is not written to disk. Regex and anchored-name patterns mask supported identifiers
+before cloud calls, though un-anchored names or residue may remain; remove or mask
+sensitive identifiers manually before loading documents when confidentiality requires it.
 
 Usage:
     from aibrain_dubai.pseudonymisation import PseudonymisationGateway

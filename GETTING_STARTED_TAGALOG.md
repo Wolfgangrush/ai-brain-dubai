@@ -6,7 +6,7 @@
 
 ## Ano ito?
 
-Isang libre, local-first na practice OS para sa mga solo advocate sa Dubai. Ini-index nito ang iyong mga case file, research notes, at client communications — at ginagawang agad na mahanap ang mga ito. Ang iyong data ay nananatili sa iyong machine — walang cloud, walang subscription.
+Isang libre, local-first na practice OS para sa mga solo advocate sa Dubai. Ini-index nito nang lokal sa iyong computer ang iyong mga case file, research notes, at client communications. Kapag gumamit ka ng cloud AI model (tulad ng Claude o Gemini), ang mga dokumento at totoong pangalan/numero ay ipinapadala sa model — alisin o i-mask ang mga client identifier bago mag-load ng dokumento kung kinakailangan ng kumpidensyalidad (maaaring gamitin nang mano-mano ang `pseudonymisation-gateway` bilang opsyonal na hakbang).
 
 **Isang Lungsod, Dalawang Sistema** — ang natatanging legal na tanawin ng Dubai: DIFC offshore (common-law · English) + Mainland (civil-law · Arabic) — sa isang tool.
 
@@ -25,9 +25,9 @@ aibrain-dubai mine ~/matters
 aibrain-dubai search "iyong paghahanap"
 ```
 
-## Mga Suportadong Hukuman (8 hukuman)
+## Mga Suportadong Hukuman (7 hukuman)
 
-**DIFC Courts:** CFI · CA · Cassation · SCT
+**DIFC Courts:** CFI · CA · SCT
 **Mainland Courts:** Dubai CFI · CA · Cassation · RDC (Rental Disputes Center)
 
 ## Pagsunod (Compliance)

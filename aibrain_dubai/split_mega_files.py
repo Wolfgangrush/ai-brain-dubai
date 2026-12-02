@@ -33,7 +33,7 @@ LUMI_DIR = Path(os.environ.get("BRAIN_SOURCE_DIR", str(HOME / "Desktop/transcrip
 
 # People we know about (for name detection in content)
 # Loaded from ~/.aibrain-dubai/known_names.json if it exists, otherwise generic fallback.
-_KNOWN_NAMES_PATH = HOME / ".brain" / "known_names.json"
+_KNOWN_NAMES_PATH = HOME / ".aibrain-dubai" / "known_names.json"
 
 
 def _load_known_people() -> list:

@@ -336,7 +336,7 @@ def _print_welcome():
     """Print welcome banner. Called when running with no arguments."""
     print(WELCOME_BANNER)
     print(
-        "  This is YOUR practice OS for Dubai. No cloud. No subscription.\n"
+        "  This is YOUR practice OS for Dubai. Local-first storage. No subscription.\n"
         "  One City, Two Systems — DIFC + Mainland in one tool.\n"
     )
     print("  Quick start:")
