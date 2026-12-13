@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "aibrain_dubai"
-version = "0.1.0"
+version = "0.1.1"
 description = "AI Brain — Dubai-DIFC Solo edition. Dual-system practice OS (DIFC common-law + Mainland civil-law) with 5-language Gulf support. Built on local memory architecture."
 readme = "README.md"
 requires-python = ">=3.9"
